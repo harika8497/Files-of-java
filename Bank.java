@@ -14,6 +14,7 @@ public class Bank {
             System.out.println("2. Withdraw");
             System.out.println("3. Display Account");
             System.out.println("4. Exit");
+            
             System.out.print("Enter your choice: ");
             choice = sc.nextInt();
 
@@ -28,7 +29,7 @@ public class Bank {
                     acc.printAccount();
                     break;
                 case 4:
-                    System.out.println("👋 Exiting... Thank you!");
+                    System.out.println(" Exiting... Thank you!");
                     break;
                 default:
                     System.out.println("⚠ Invalid Choice! Please try again.\n");
